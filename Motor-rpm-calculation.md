@@ -15,10 +15,10 @@ Find the power requirements to run the equipment's given in the question.
 3.] Arduino Uno (AT mega 328P).
 
      The current consumption in Arduino Uno (AT mega 328P) is about 26uA at 5V and 21uA at 3.3V.
-
 4.] 2 PIR Sensors.
  
       The PIR motion sensor can work with at least 5V. However, the voltage may not be enough for 
       the L78L05 voltage regulator to work reliably depending on your power supply. The datasheet 
       indicates that the dropout voltage is about ~1.7V to ~2.0V. Therefore, the PIR motion sensor's 
       minimum voltage of about ~6.7V to ~7.0V is needed.
+
